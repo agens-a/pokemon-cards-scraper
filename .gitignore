@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Środowiska wirtualne
+.venv/
+venv/
+env/
+
+# Pliki systemowe
+.DS_Store
+Thumbs.db
+
+# Edytory / IDE
+.vscode/
+.idea/
