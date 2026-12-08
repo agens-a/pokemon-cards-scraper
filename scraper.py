@@ -1,11 +1,10 @@
 import requests
-from bs4 import BeautifulSoup
 import schedule
 import os
-import pandas as pd
-from selenium import webdriver
-from bs4 import BeautifulSoup
 import time
+import pandas as pd
+from bs4 import BeautifulSoup
+from selenium import webdriver
 from datetime import date
 
 today = date.today()
@@ -19,12 +18,11 @@ url4="https://pokemoncardprices.io/top-100-pokemon-cards?page=4"
 
 
 def scraper(URL):
-    driver = webdriver.Chrome()  #odpala wyszukiwarke
+    driver = webdriver.Chrome() 
     driver.get(URL)
     time.sleep(3)
     html = driver.page_source
 
-    #response = requests.get(URL, headers=headers)
     soup = BeautifulSoup(html, 'html.parser')
     cards = soup.find_all('div', {"data-slot": "card-content"})
 
